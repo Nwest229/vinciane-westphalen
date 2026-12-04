@@ -3,174 +3,80 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Westphalen Beratung — Coaching &amp; Supervision für Führungskräfte und Teams</title>
-  <meta name="description" content="Professionelles Coaching, Supervision und Organisationsberatung für Führungskräfte, Teams und Organisationen. Maßgeschneiderte, interkulturelle Begleitung in Deutschland, Frankreich, der Schweiz, Belgien und Luxemburg – vor Ort und online." />
+  <title>Westphalen Beratung – Coaching, Supervision &amp; Organisationsberatung</title>
+  <meta name="description" content="Coaching, Supervision und Organisationsberatung für Führungskräfte, Teams und Organisationen – maßgeschneidert, interkulturell und vertraulich." />
+  <meta name="robots" content="noindex" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/png" href="assets/img/logo-5.png" />
-  <link rel="stylesheet" href="assets/css/style.css?v=2" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/img/logo-mark.png" />
+  <link rel="stylesheet" href="assets/css/v3.css?v=3" />
+  <link rel="stylesheet" href="assets/css/v3-geo.css?v=1" />
 </head>
 <body>
-<a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-<!-- ===================== HEADER ===================== -->
-<header class="site-header">
-  <div class="wrap nav">
-    <a class="brand" href="index.html" aria-label="Startseite – Westphalen Beratung">
-      <img class="brand__logo" src="assets/img/logo-5.png" alt="" width="48" height="40" />
-      <span class="brand__text">
-        <span class="brand__name">Westphalen Beratung</span>
-        <span class="brand__tag">Coaching · Supervision · Organisationsberatung</span>
-      </span>
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="index.html" aria-label="Westphalen Beratung – Start">
+      <img src="assets/img/logo-mark.png" alt="" />
+      <span><b>Westphalen Beratung</b><small>Coaching · Supervision · Organisationsberatung</small></span>
     </a>
-    <button class="nav-toggle" aria-label="Menü öffnen" aria-controls="nav-links" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="nav-links">
-      <li><a class="active" href="index.html">Start</a></li>
+    <ul class="nav__links">
+      <li><a href="index.html">Start</a></li>
       <li><a href="leistungen.html">Leistungen</a></li>
-      <li><a href="referenzen.html">Referenzen</a></li>
       <li><a href="ueber-mich.html">Über mich</a></li>
-      <li><a href="kontakt.html">Kontakt</a></li>
-      <li class="nav-cta"><a class="btn btn-primary" href="kontakt.html">Erstgespräch buchen</a></li>
+      <li><a href="referenzen.html">Referenzen</a></li>
     </ul>
+    <div class="nav__right">
+      <a class="btn btn-navy" href="kontakt.html">Kontakt aufnehmen</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
   </div>
+  <nav class="nav__mobile" id="navMobile"><div class="wrap">
+    <a href="index.html">Start</a><a href="leistungen.html">Leistungen</a><a href="ueber-mich.html">Über mich</a><a href="referenzen.html">Referenzen</a><a href="kontakt.html">Kontakt</a>
+  </div></nav>
 </header>
 
-<main id="main">
-
-  <!-- ===================== HERO ===================== -->
-  <section class="hero">
-    <div class="wrap grid grid-2">
-      <div class="hero__content">
-        <p class="eyebrow">Coaching &amp; Organisationsberatung</p>
-        <h1>Professionelles Coaching &amp; Organisationsberatung für Führungskräfte und Teams</h1>
-        <p class="lead">Veränderung braucht Klarheit. Und den richtigen Partner an Ihrer Seite.</p>
-        <p>Sie stehen vor wichtigen Entscheidungen – für sich selbst, Ihr Team oder Ihre Organisation? Sie suchen nach Orientierung bei der beruflichen Neuausrichtung, wollen anstehende Herausforderungen besser verstehen oder nachhaltige Strukturen aufbauen, die wirklich tragen?</p>
-        <div class="cta-actions" style="justify-content:flex-start">
-          <a class="btn btn-primary btn-arrow" href="kontakt.html">Erstgespräch buchen</a>
-          <a class="btn btn-outline" href="leistungen.html">Meine Leistungen</a>
-        </div>
+<!-- HERO (einzige Sektion der Startseite: die Zusammenfassung) -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="label">Coaching · Supervision · Organisationsberatung</p>
+      <h1>Klarheit für Führungskräfte, Teams und <span class="accent">Organisationen.</span></h1>
+      <p class="hero__sub">Maßgeschneiderte Begleitung durch Veränderung – damit Entscheidungen tragen und Teams handlungsfähig bleiben.</p>
+      <div class="hero__cta">
+        <a class="btn btn-primary" href="leistungen.html">Leistungen entdecken</a>
+        <a class="textlink" href="ueber-mich.html">Mehr über mich →</a>
       </div>
-      <div class="hero__media">
-        <img src="assets/img/hero-gespraech.jpg" width="2000" height="1334"
-             alt="Vinciane von Westphalen im Gespräch mit einem Klienten an einem hellen Besprechungstisch" />
+      <div class="hero__pills">
+        <div class="hero__pill"><b>Maßgeschneidert</b><span>Keine Schablonen, sondern Lösungen für Ihre Situation.</span></div>
+        <div class="hero__pill"><b>Interkulturell</b><span>Deutsch-französischer Hintergrund – Brücken zwischen Welten.</span></div>
+        <div class="hero__pill"><b>Vertraulich</b><span>Ein analytischer Blick von außen, diskret und ohne Agenda.</span></div>
       </div>
     </div>
-  </section>
-
-  <!-- ===================== INTRO ===================== -->
-  <section class="section section--white">
-    <div class="wrap narrow">
-      <p class="lead" style="color:var(--navy-800)">Vielleicht möchten Sie Schwächen in Stärken verwandeln, konkrete und nachhaltige Lösungen entwickeln oder stabile, effiziente Teams formen, die auch in Zeiten des Wandels handlungsfähig bleiben?</p>
-      <p>Dann freue ich mich, Sie kennenzulernen und Sie als Coach und Beraterin auf einem Teil des Weges zu begleiten.</p>
-    </div>
-  </section>
-
-  <!-- ===================== ANSATZ ===================== -->
-  <section class="section section--paper2">
-    <div class="wrap grid grid-2 reverse">
-      <div class="portrait-frame">
-        <img src="assets/img/portrait-warm.jpg" width="2000" height="1334"
-             alt="Porträt von Vinciane von Westphalen" />
-      </div>
-      <div>
-        <p class="eyebrow">Mein Ansatz</p>
-        <h2>Maßgeschneiderte Begleitung – erfahren, professionell und individuell</h2>
-        <p>Mein Ansatz ist <span class="serif-accent">„sur mesure“</span> – maßgeschneidert: Ich entwickle keine Schablonen-Lösungen, sondern erarbeite gemeinsam mit Ihnen die Ziel- und Aufgabenstellung, die zu Ihrer Situation passt. Meine Vorgehensweise ist flexibel und strukturiert zugleich, fundiert durch langjährige Erfahrung in Führungskräfte-Coaching, Team-Supervision und interkultureller Beratung und bei Bedarf vernetzt mit anderen Experten.</p>
-        <p>Als Französin, die seit knapp 30 Jahren in Deutschland lebt, ist interkulturelle Zusammenarbeit für mich kein abstrakter Begriff, sondern täglich gelebte Praxis – besonders in der deutsch-französischen Zusammenarbeit.</p>
-        <p>Ich begleite Sie durch Veränderungsprozesse, Herausforderungen, Krisensituationen und Umbruchphasen – ob als Führungskraft, Team oder Organisation. Immer mit dem Fokus auf Führung, Managementaufgaben und nachhaltige Entwicklung.</p>
-        <a class="btn btn-outline" href="ueber-mich.html">Mehr über mich</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== MOTTO-BAND ===================== -->
-  <section class="motto-band">
-    <img src="assets/img/see-segelboot.jpg" alt="Einzelnes Segelboot auf dem offenen Meer – Sinnbild für Orientierung und Weg" />
-    <div class="motto-band__inner">
-      <span class="kicker">Mein Motto</span>
-      <p>Unterschiede in Stärken verwandeln und Brücken bauen.</p>
-    </div>
-  </section>
-
-  <!-- ===================== EINZUGSGEBIETE ===================== -->
-  <section class="section section--navy">
-    <div class="wrap">
-      <p class="eyebrow" style="color:var(--terra-500)">Einzugsgebiete</p>
-      <h2>Vor Ort in Deutschland, Frankreich, der Schweiz, Belgien und Luxemburg – und international online</h2>
-      <p class="measure">Ich begleite Sie grenzüberschreitend in Deutschland, Frankreich, der Schweiz, Belgien und Luxemburg. Darüber hinaus biete ich deutschlandweit und international Online-Coaching an.</p>
-      <div class="regions mt-2">
-        <div class="region"><p>Deutschland</p></div>
-        <div class="region"><p>Frankreich</p></div>
-        <div class="region"><p>Schweiz</p></div>
-        <div class="region"><p>Belgien</p></div>
-        <div class="region"><p>Luxemburg</p></div>
-        <div class="region"><p>Online – international</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== CTA ===================== -->
-  <section class="section section--paper2 cta-band">
-    <div class="wrap narrow">
-      <h2>Lassen Sie uns ins Gespräch kommen</h2>
-      <p>Buchen Sie jetzt ein unverbindliches Erstgespräch und wir finden gemeinsam heraus, wie ich Sie unterstützen kann.</p>
-      <div class="cta-actions">
-        <a class="btn btn-primary btn-arrow" href="kontakt.html">Erstgespräch buchen</a>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<!-- ===================== FOOTER ===================== -->
-<footer class="site-footer">
-  <div class="wrap footer-grid">
-    <div class="footer-brand">
-      <div class="footer-logo">
-        <img src="assets/img/logo-5-light.png" alt="" width="46" height="38" />
-        <span>
-          <span class="brand__name" style="font-family:var(--serif);font-size:1.28rem;font-weight:600;">Westphalen Beratung</span><br>
-          <span class="brand__tag" style="font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;">Coaching · Supervision · Organisationsberatung</span>
-        </span>
-      </div>
-      <p>Maßgeschneiderte Begleitung für Führungskräfte, Teams und Organisationen – interkulturell, vertraulich und nachhaltig.</p>
-      <p class="footer-cred">Master Coaching, Organisationsberatung &amp; Supervision · Universität Paris VI (La Sorbonne) · Goethe-Institut</p>
-      <div class="footer-member">
-        <img src="assets/img/dgsv-logo.png" alt="Logo DGSv – Deutsche Gesellschaft für Supervision und Coaching" width="128" height="74" />
-        <span>Mitglied der DGSv –<br>Deutsche Gesellschaft für Supervision und Coaching e.V.</span>
-      </div>
-    </div>
-    <div class="footer-col">
-      <h4>Navigation</h4>
-      <ul>
-        <li><a href="index.html">Start</a></li>
-        <li><a href="leistungen.html">Leistungen</a></li>
-        <li><a href="referenzen.html">Referenzen</a></li>
-        <li><a href="ueber-mich.html">Über mich</a></li>
-        <li><a href="kontakt.html">Kontakt</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>Einzugsgebiete</h4>
-      <ul>
-        <li>Deutschland · Frankreich · Schweiz</li>
-        <li>Belgien · Luxemburg</li>
-        <li>International: Online-Coaching</li>
-      </ul>
-    </div>
+    <figure class="hero__media"><img src="assets/img/portrait-fenster.jpg" alt="Vinciane von Westphalen" style="object-position:62% center" /></figure>
   </div>
-  <div class="wrap footer-bottom">
+</section>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <b>Westphalen Beratung</b><small>Coaching · Supervision · Organisationsberatung</small>
+      <p>Maßgeschneiderte Begleitung für Führungskräfte, Teams und Organisationen – interkulturell, vertraulich und nachhaltig.</p>
+    </div>
+    <div><h4>Navigation</h4><ul>
+      <li><a href="index.html">Start</a></li><li><a href="leistungen.html">Leistungen</a></li><li><a href="ueber-mich.html">Über mich</a></li><li><a href="referenzen.html">Referenzen</a></li><li><a href="kontakt.html">Kontakt</a></li>
+    </ul></div>
+    <div><h4>Einzugsgebiete</h4><ul>
+      <li>Deutschland · Frankreich · Schweiz</li><li>Belgien · Luxemburg</li><li>International: Online-Coaching</li>
+    </ul></div>
+  </div>
+  <div class="wrap foot__bottom">
     <span>© 2026 Westphalen Beratung</span>
-    <span>
-      <a href="impressum.html">Impressum</a> &nbsp;·&nbsp;
-      <a href="datenschutz.html">Datenschutz</a>
-    </span>
+    <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=2"></script>
+<script src="assets/js/site.js?v=1"></script>
 </body>
 </html>

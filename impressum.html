@@ -3,131 +3,92 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Impressum | Westphalen Beratung</title>
+  <title>Impressum – Westphalen Beratung</title>
   <meta name="robots" content="noindex" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/png" href="assets/img/logo-5.png" />
-  <link rel="stylesheet" href="assets/css/style.css?v=2" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/img/logo-mark.png" />
+  <link rel="stylesheet" href="assets/css/v3.css?v=3" />
+  <link rel="stylesheet" href="assets/css/v3-geo.css?v=1" />
 </head>
 <body>
-<a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-<header class="site-header">
-  <div class="wrap nav">
-    <a class="brand" href="index.html" aria-label="Startseite – Westphalen Beratung">
-      <img class="brand__logo" src="assets/img/logo-5.png" alt="" width="48" height="40" />
-      <span class="brand__text">
-        <span class="brand__name">Westphalen Beratung</span>
-        <span class="brand__tag">Coaching · Supervision · Organisationsberatung</span>
-      </span>
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="index.html" aria-label="Westphalen Beratung – Start">
+      <img src="assets/img/logo-mark.png" alt="" />
+      <span><b>Westphalen Beratung</b><small>Coaching · Supervision · Organisationsberatung</small></span>
     </a>
-    <button class="nav-toggle" aria-label="Menü öffnen" aria-controls="nav-links" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="nav-links">
+    <ul class="nav__links">
       <li><a href="index.html">Start</a></li>
       <li><a href="leistungen.html">Leistungen</a></li>
-      <li><a href="referenzen.html">Referenzen</a></li>
       <li><a href="ueber-mich.html">Über mich</a></li>
-      <li><a href="kontakt.html">Kontakt</a></li>
-      <li class="nav-cta"><a class="btn btn-primary" href="kontakt.html">Erstgespräch buchen</a></li>
+      <li><a href="referenzen.html">Referenzen</a></li>
     </ul>
+    <div class="nav__right">
+      <a class="btn btn-navy" href="kontakt.html">Kontakt aufnehmen</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
   </div>
+  <nav class="nav__mobile" id="navMobile"><div class="wrap">
+    <a href="index.html">Start</a><a href="leistungen.html">Leistungen</a><a href="ueber-mich.html">Über mich</a><a href="referenzen.html">Referenzen</a><a href="kontakt.html">Kontakt</a>
+  </div></nav>
 </header>
 
-<main id="main">
-  <section class="section section--white">
-    <div class="wrap narrow">
-      <p class="eyebrow">Rechtliches</p>
-      <h1>Impressum</h1>
+<section class="phead"><div class="wrap phead__in">
+  <p class="label">Rechtliches</p>
+  <h1>Impressum.</h1>
+</div></section>
 
-      <p style="background:var(--terra-100);color:var(--navy-800);padding:1rem 1.2rem;border-radius:3px;max-width:66ch">
-        <strong>Hinweis:</strong> Dies ist eine Vorlage. Die folgenden Angaben müssen noch mit den korrekten,
-        rechtsverbindlichen Daten ergänzt werden (Angaben gemäß § 5 DDG / § 18 MStV).
-      </p>
+<section class="sec">
+  <div class="wrap" style="max-width:820px">
+    <p style="background:var(--blue-50);color:var(--navy);padding:1rem 1.2rem;border-radius:var(--radius);max-width:66ch;margin:0 0 2rem">
+      <strong>Hinweis:</strong> Dies ist eine Vorlage. Die folgenden Angaben müssen noch mit den korrekten,
+      rechtsverbindlichen Daten ergänzt werden (Angaben gemäß § 5 DDG / § 18 MStV).
+    </p>
 
-      <h2>Angaben gemäß § 5 DDG</h2>
-      <p>
-        Vinciane von Westphalen<br>
-        [Straße und Hausnummer]<br>
-        [PLZ und Ort]<br>
-        Deutschland
-      </p>
+    <h2>Angaben gemäß § 5 DDG</h2>
+    <p style="color:var(--muted)">Vinciane von Westphalen<br>[Straße und Hausnummer]<br>[PLZ und Ort]<br>Deutschland</p>
 
-      <h2>Kontakt</h2>
-      <p>
-        Telefon: [Telefonnummer ergänzen]<br>
-        E-Mail: [E-Mail-Adresse ergänzen]
-      </p>
+    <h2 style="margin-top:2rem">Kontakt</h2>
+    <p style="color:var(--muted)">Telefon: [Telefonnummer ergänzen]<br>E-Mail: [E-Mail-Adresse ergänzen]</p>
 
-      <h2>Berufsbezeichnung &amp; berufsrechtliche Angaben</h2>
-      <p>
-        Berufsbezeichnung: Coach, Supervisorin, Organisationsberaterin<br>
-        Kammerzugehörigkeit: [falls zutreffend ergänzen]<br>
-        Zuständige Aufsichtsbehörde: [falls zutreffend ergänzen]
-      </p>
+    <h2 style="margin-top:2rem">Berufsbezeichnung &amp; berufsrechtliche Angaben</h2>
+    <p style="color:var(--muted)">Berufsbezeichnung: Coach, Supervisorin, Organisationsberaterin<br>Kammerzugehörigkeit: [falls zutreffend ergänzen]<br>Zuständige Aufsichtsbehörde: [falls zutreffend ergänzen]</p>
 
-      <h2>Umsatzsteuer-ID</h2>
-      <p>Umsatzsteuer-Identifikationsnummer gemäß § 27&nbsp;a UStG: [falls vorhanden ergänzen]</p>
+    <h2 style="margin-top:2rem">Umsatzsteuer-ID</h2>
+    <p style="color:var(--muted)">Umsatzsteuer-Identifikationsnummer gemäß § 27&nbsp;a UStG: [falls vorhanden ergänzen]</p>
 
-      <h2>Verantwortlich für den Inhalt</h2>
-      <p>Vinciane von Westphalen (Anschrift wie oben)</p>
+    <h2 style="margin-top:2rem">Verantwortlich für den Inhalt</h2>
+    <p style="color:var(--muted)">Vinciane von Westphalen (Anschrift wie oben)</p>
 
-      <h2>Streitschlichtung</h2>
-      <p>Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit. Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+    <h2 style="margin-top:2rem">Streitschlichtung</h2>
+    <p style="color:var(--muted)">Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit. Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
 
-      <p class="mt-2"><a class="btn btn-outline" href="index.html">Zurück zur Startseite</a></p>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
-  <div class="wrap footer-grid">
-    <div class="footer-brand">
-      <div class="footer-logo">
-        <img src="assets/img/logo-5-light.png" alt="" width="46" height="38" />
-        <span>
-          <span class="brand__name" style="font-family:var(--serif);font-size:1.28rem;font-weight:600;">Westphalen Beratung</span><br>
-          <span class="brand__tag" style="font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;">Coaching · Supervision · Organisationsberatung</span>
-        </span>
-      </div>
-      <p>Maßgeschneiderte Begleitung für Führungskräfte, Teams und Organisationen – interkulturell, vertraulich und nachhaltig.</p>
-      <p class="footer-cred">Master Coaching, Organisationsberatung &amp; Supervision · Universität Paris VI (La Sorbonne) · Goethe-Institut</p>
-      <div class="footer-member">
-        <img src="assets/img/dgsv-logo.png" alt="Logo DGSv – Deutsche Gesellschaft für Supervision und Coaching" width="128" height="74" />
-        <span>Mitglied der DGSv –<br>Deutsche Gesellschaft für Supervision und Coaching e.V.</span>
-      </div>
-    </div>
-    <div class="footer-col">
-      <h4>Navigation</h4>
-      <ul>
-        <li><a href="index.html">Start</a></li>
-        <li><a href="leistungen.html">Leistungen</a></li>
-        <li><a href="referenzen.html">Referenzen</a></li>
-        <li><a href="ueber-mich.html">Über mich</a></li>
-        <li><a href="kontakt.html">Kontakt</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>Einzugsgebiete</h4>
-      <ul>
-        <li>Deutschland · Frankreich · Schweiz</li>
-        <li>Belgien · Luxemburg</li>
-        <li>International: Online-Coaching</li>
-      </ul>
-    </div>
+    <p style="margin-top:2.4rem"><a class="btn btn-ghost" href="index.html">← Zurück zur Startseite</a></p>
   </div>
-  <div class="wrap footer-bottom">
+</section>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <b>Westphalen Beratung</b><small>Coaching · Supervision · Organisationsberatung</small>
+      <p>Maßgeschneiderte Begleitung für Führungskräfte, Teams und Organisationen – interkulturell, vertraulich und nachhaltig.</p>
+    </div>
+    <div><h4>Navigation</h4><ul>
+      <li><a href="index.html">Start</a></li><li><a href="leistungen.html">Leistungen</a></li><li><a href="ueber-mich.html">Über mich</a></li><li><a href="referenzen.html">Referenzen</a></li><li><a href="kontakt.html">Kontakt</a></li>
+    </ul></div>
+    <div><h4>Einzugsgebiete</h4><ul>
+      <li>Deutschland · Frankreich · Schweiz</li><li>Belgien · Luxemburg</li><li>International: Online-Coaching</li>
+    </ul></div>
+  </div>
+  <div class="wrap foot__bottom">
     <span>© 2026 Westphalen Beratung</span>
-    <span>
-      <a href="impressum.html">Impressum</a> &nbsp;·&nbsp;
-      <a href="datenschutz.html">Datenschutz</a>
-    </span>
+    <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=2"></script>
+<script src="assets/js/site.js?v=1"></script>
 </body>
 </html>
