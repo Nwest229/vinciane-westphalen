@@ -1,0 +1,26 @@
+/* V3 · V-in-W (Logo-5) — klar, kantig, selbstbewusst. Passt zum soliden, geometrischen Monogramm. */
+:root{
+  --navy:#17284d;        /* Marine des Monogramms */
+  --navy-700:#1f3362;
+  --blue:#2458c9;        /* kräftiger Akzentblau */
+  --blue-700:#1c47a6;
+  --blue-50:#e9eefc;
+  --ink:#19212e;
+  --muted:#586172;
+  --bg:#fff;
+  --bg-2:#eef2f8;
+  --line:#dde4ee;
+  --radius:2px;          /* scharfe Kanten wie die Schnitte im Logo */
+}
+h1,h2,h3,h4{font-family:'Space Grotesk','Inter',system-ui,sans-serif;letter-spacing:-.03em;font-weight:700}
+h1{letter-spacing:-.035em}
+.brand b{font-family:'Space Grotesk','Inter',system-ui,sans-serif;letter-spacing:-.02em;font-weight:700}
+.label{font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.btn{border-radius:2px}
+.hero__media img,.kontakt-img,.about__media img,.explore__panel,.stepc,.value,.tile,.quote,.card,.field input,.field textarea,.aband,.aband__fig img{border-radius:2px}
+.hero{background:linear-gradient(180deg,#fff,var(--bg-2))}
+.hero h1 .accent{color:var(--blue)}
+/* geometrischer Akzent: kantige Kopflinie unter dem Label */
+.sec-head .label::after,.phead .label::after{content:"";display:inline-block;width:28px;height:2px;background:var(--blue);margin-left:.6rem;vertical-align:middle}
+/* Marke/Logo etwas präsenter */
+.brand img{width:50px}
